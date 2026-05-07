@@ -8,7 +8,7 @@ local config = wezterm.config_builder()
 
 config.color_scheme = "Tokyo Night Moon"
 
-config.font = wezterm.font ("Meslo LG M DZ for Powerline")
+config.font = wezterm.font("JetBrains Mono")
 config.font_size = 12
 
 config.initial_cols = 80
