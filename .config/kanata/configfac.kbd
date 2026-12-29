@@ -1,0 +1,21 @@
+(defcfg
+  process-unmapped-keys yes
+)
+
+(defsrc
+  z x
+)
+
+(defvar
+  tap-time 210
+  hold-time 200
+)
+
+(defalias
+  z-shift (tap-hold $tap-time $hold-time z lsft)
+  x-ctrl  (tap-hold $tap-time $hold-time x lctl)
+)
+
+(deflayer base
+  @z-shift @x-ctrl
+)

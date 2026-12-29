@@ -1,0 +1,23 @@
+# Madnatory stuff yay
+  warp-terminal
+  google-chrome
+  waypaper
+  papirus-folders-git
+  ttf-meslo
+  ttf-meslo-nerd-font-powerlevel10k
+  clipman
+  usbimager
+  ventoy-bin
+  timeshift-autosnap
+  speed-test
+  kanata
+  timeshift-autosnap
+  obsidian-bin
+  perl-image-exiftoolyt-dlp
+  wasabi-wallet-bin
+  discord_arch_electron
+  balatro-mod-manager-bin
+  polymc
+  game-devices-udev
+  ngrok
+  binaryninja-free

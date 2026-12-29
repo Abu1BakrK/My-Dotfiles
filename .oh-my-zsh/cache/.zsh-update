@@ -1,0 +1,7 @@
+LAST_EPOCH=20742
+EXIT_STATUS=128
+ERROR='error: ’.config/btop/.gitignore’ is beyond a symbolic link
+fatal: Unable to process path .config/btop/.gitignore
+Cannot save the current worktree state
+fatal: Cannot autostash
+There was an error updating. Try again later?'

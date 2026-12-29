@@ -1,0 +1,54 @@
+.booru {
+  .images {
+    .image-button {
+      > button {
+        padding: 0px;
+      }
+    }
+  }
+
+  .bottom {
+    .bottom-bar {
+      @include module;
+      background: $background-semi-transparent;
+      margin-top: 10px;
+
+      .input {
+        @include module;
+        background: $background-semi-transparent;
+        entry {
+          background-color: transparent;
+        }
+
+        .clear {
+          @extend .danger;
+        }
+        .tags {
+          * {
+            font-size: 0.95em;
+          }
+
+          .separator {
+            border-top: 1px solid $secondary;
+          }
+
+          button.tag.rating {
+            &:hover {
+              background: $blue;
+            }
+          }
+          button.tag.enabled {
+            &:hover {
+              background: $red;
+            }
+          }
+          button.tag.fetched {
+            &:hover {
+              background: $green;
+            }
+          }
+        }
+      }
+    }
+  }
+}

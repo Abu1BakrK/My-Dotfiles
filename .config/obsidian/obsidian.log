@@ -1,0 +1,1767 @@
+2026-01-18 16:18:48 Loading main app package /opt/Obsidian/resources/obsidian.asar
+2026-01-18 16:18:48 Checking for update using Github
+2026-01-18 16:18:49 Success.
+2026-01-18 16:18:49 Latest version is 1.11.4
+2026-01-18 16:18:49 App is up to date.
+2026-01-19 02:28:04 Loading main app package /opt/Obsidian/resources/obsidian.asar
+2026-01-19 02:28:05 Checking for update using Github
+2026-01-19 02:28:05 Success.
+2026-01-19 02:28:05 Latest version is 1.11.4
+2026-01-19 02:28:05 App is up to date.
+2026-01-19 02:44:02 Loading main app package /opt/Obsidian/resources/obsidian.asar
+2026-01-19 02:44:02 Checking for update using Github
+2026-01-19 02:44:03 Success.
+2026-01-19 02:44:03 Latest version is 1.11.4
+2026-01-19 02:44:03 App is up to date.
+2026-01-19 03:44:02 Checking for update using Github
+2026-01-19 03:44:02 Success.
+2026-01-19 03:44:02 Latest version is 1.11.4
+2026-01-19 03:44:02 App is up to date.
+2026-01-19 04:44:02 Checking for update using Github
+2026-01-19 04:44:02 Success.
+2026-01-19 04:44:02 Latest version is 1.11.4
+2026-01-19 04:44:02 App is up to date.
+2026-01-19 13:57:34 Checking for update using Github
+2026-01-19 13:57:34 Success.
+2026-01-19 13:57:34 Latest version is 1.11.4
+2026-01-19 13:57:34 App is up to date.
+2026-01-19 14:57:34 Checking for update using Github
+2026-01-19 14:57:34 Success.
+2026-01-19 14:57:34 Latest version is 1.11.4
+2026-01-19 14:57:34 App is up to date.
+2026-01-19 15:57:34 Checking for update using Github
+2026-01-19 15:57:34 Success.
+2026-01-19 15:57:34 Latest version is 1.11.4
+2026-01-19 15:57:34 App is up to date.
+2026-01-19 16:57:34 Checking for update using Github
+2026-01-19 16:57:34 Success.
+2026-01-19 16:57:34 Latest version is 1.11.4
+2026-01-19 16:57:34 App is up to date.
+2026-01-19 17:57:34 Checking for update using Github
+2026-01-19 17:57:35 Success.
+2026-01-19 17:57:35 Latest version is 1.11.4
+2026-01-19 17:57:35 App is up to date.
+2026-01-19 18:57:35 Checking for update using Github
+2026-01-19 18:57:35 Success.
+2026-01-19 18:57:35 Latest version is 1.11.4
+2026-01-19 18:57:35 App is up to date.
+2026-01-19 19:57:35 Checking for update using Github
+2026-01-19 19:57:35 Success.
+2026-01-19 19:57:35 Latest version is 1.11.4
+2026-01-19 19:57:35 App is up to date.
+2026-01-22 13:00:43 Loading main app package /opt/Obsidian/resources/obsidian.asar
+2026-01-22 13:00:45 Checking for update using Github
+2026-01-22 13:00:46 Success.
+2026-01-22 13:00:46 Latest version is 1.11.5
+2026-01-22 13:00:46 Downloading update from https://github.com/obsidianmd/obsidian-releases/releases/download/v1.11.5/obsidian-1.11.5.asar.gz
+2026-01-22 13:00:59 Verifying hash & signature. Size= 8771203
+2026-01-22 13:00:59 Saving file
+2026-01-22 13:00:59 Update complete.
+2026-01-22 14:00:43 Checking for update using Github
+2026-01-22 14:00:43 Success.
+2026-01-22 14:00:43 Latest version is 1.11.5
+2026-01-22 14:00:43 An update is already downloaded.
+2026-01-22 15:00:43 Checking for update using Github
+2026-01-22 15:00:43 Success.
+2026-01-22 15:00:43 Latest version is 1.11.5
+2026-01-22 15:00:43 An update is already downloaded.
+2026-01-22 16:00:43 Checking for update using Github
+2026-01-22 16:00:43 Success.
+2026-01-22 16:00:43 Latest version is 1.11.5
+2026-01-22 16:00:43 An update is already downloaded.
+2026-08-19 03:13:22 Loaded main app package /opt/Obsidian/resources/obsidian.asar
+2026-08-19 03:13:26 Checking for update using Github
+2026-08-19 03:13:28 Success.
+2026-08-19 03:13:28 Latest version is 1.13.7
+2026-08-19 03:13:28 Downloading update from https://github.com/obsidianmd/obsidian-releases/releases/download/v1.13.7/obsidian-1.13.7.asar.gz
+2026-08-19 03:13:30 Verifying hash & signature. Size= 8773048
+2026-08-19 03:13:30 Saving file
+2026-08-19 03:13:31 Update complete.
+2026-08-19 03:19:03 Loaded updated app package /home/abubakr/.config/obsidian/obsidian-1.13.7.asar
+2026-08-19 03:19:03 Checking for update using Github
+2026-08-19 03:19:04 Success.
+2026-08-19 03:19:04 Latest version is 1.13.7
+2026-08-19 03:19:04 App is up to date.
+2026-08-19 13:19:02 Loaded updated app package /home/abubakr/.config/obsidian/obsidian-1.13.7.asar
+2026-08-19 13:19:02 Checking for update using Github
+2026-08-19 13:19:05 Success.
+2026-08-19 13:19:05 Latest version is 1.13.7
+2026-08-19 13:19:05 App is up to date.
+2026-08-19 14:19:02 Checking for update using Github
+2026-08-19 14:19:02 Success.
+2026-08-19 14:19:02 Latest version is 1.13.7
+2026-08-19 14:19:02 App is up to date.
+2026-08-19 15:19:02 Checking for update using Github
+2026-08-19 15:19:02 Success.
+2026-08-19 15:19:02 Latest version is 1.13.7
+2026-08-19 15:19:02 App is up to date.
+2026-08-19 16:19:02 Checking for update using Github
+2026-08-19 16:19:02 Success.
+2026-08-19 16:19:02 Latest version is 1.13.7
+2026-08-19 16:19:02 App is up to date.
+2026-08-19 17:19:02 Checking for update using Github
+2026-08-19 17:19:03 Success.
+2026-08-19 17:19:03 Latest version is 1.13.7
+2026-08-19 17:19:03 App is up to date.
+2026-08-19 18:19:02 Checking for update using Github
+2026-08-19 18:19:02 Success.
+2026-08-19 18:19:02 Latest version is 1.13.7
+2026-08-19 18:19:02 App is up to date.
+2026-08-19 19:19:02 Checking for update using Github
+2026-08-19 19:19:03 Success.
+2026-08-19 19:19:03 Latest version is 1.13.7
+2026-08-19 19:19:03 App is up to date.
+2026-08-19 20:19:03 Checking for update using Github
+2026-08-19 20:19:03 Success.
+2026-08-19 20:19:03 Latest version is 1.13.7
+2026-08-19 20:19:03 App is up to date.
+2026-08-19 21:19:03 Checking for update using Github
+2026-08-19 21:19:03 Success.
+2026-08-19 21:19:03 Latest version is 1.13.7
+2026-08-19 21:19:03 App is up to date.
+2026-08-20 00:25:25 Checking for update using Github
+2026-08-20 00:25:26 Success.
+2026-08-20 00:25:26 Latest version is 1.13.7
+2026-08-20 00:25:26 App is up to date.
+2026-08-20 01:25:25 Checking for update using Github
+2026-08-20 01:25:26 Success.
+2026-08-20 01:25:26 Latest version is 1.13.7
+2026-08-20 01:25:26 App is up to date.
+2026-08-20 02:25:26 Checking for update using Github
+2026-08-20 02:25:26 Success.
+2026-08-20 02:25:26 Latest version is 1.13.7
+2026-08-20 02:25:26 App is up to date.
+2026-08-20 03:25:26 Checking for update using Github
+2026-08-20 03:25:26 Success.
+2026-08-20 03:25:26 Latest version is 1.13.7
+2026-08-20 03:25:26 App is up to date.
+2026-08-20 15:26:42 Checking for update using Github
+2026-08-20 15:26:42 Success.
+2026-08-20 15:26:42 Latest version is 1.13.7
+2026-08-20 15:26:42 App is up to date.
+2026-08-20 16:26:42 Checking for update using Github
+2026-08-20 16:26:42 Success.
+2026-08-20 16:26:42 Latest version is 1.13.7
+2026-08-20 16:26:42 App is up to date.
+2026-08-20 17:26:42 Checking for update using Github
+2026-08-20 17:26:42 Success.
+2026-08-20 17:26:42 Latest version is 1.13.7
+2026-08-20 17:26:42 App is up to date.
+2026-08-20 18:26:42 Checking for update using Github
+2026-08-20 18:26:42 Success.
+2026-08-20 18:26:42 Latest version is 1.13.7
+2026-08-20 18:26:42 App is up to date.
+2026-08-20 19:26:42 Checking for update using Github
+2026-08-20 19:26:43 Success.
+2026-08-20 19:26:43 Latest version is 1.13.7
+2026-08-20 19:26:43 App is up to date.
+2026-08-20 20:26:43 Checking for update using Github
+2026-08-20 20:26:44 Success.
+2026-08-20 20:26:44 Latest version is 1.13.7
+2026-08-20 20:26:44 App is up to date.
+2026-08-20 21:26:42 Checking for update using Github
+2026-08-20 21:26:43 Success.
+2026-08-20 21:26:43 Latest version is 1.13.7
+2026-08-20 21:26:43 App is up to date.
+2026-08-21 00:47:03 Checking for update using Github
+2026-08-21 00:47:04 Success.
+2026-08-21 00:47:04 Latest version is 1.13.7
+2026-08-21 00:47:04 App is up to date.
+2026-08-21 01:47:03 Checking for update using Github
+2026-08-21 01:47:03 Success.
+2026-08-21 01:47:03 Latest version is 1.13.7
+2026-08-21 01:47:03 App is up to date.
+2026-08-21 02:47:03 Checking for update using Github
+2026-08-21 02:47:03 Success.
+2026-08-21 02:47:03 Latest version is 1.13.7
+2026-08-21 02:47:03 App is up to date.
+2026-08-21 03:47:03 Checking for update using Github
+2026-08-21 03:47:04 Success.
+2026-08-21 03:47:04 Latest version is 1.13.7
+2026-08-21 03:47:04 App is up to date.
+2026-08-21 12:43:00 Checking for update using Github
+2026-08-21 12:43:02 Success.
+2026-08-21 12:43:02 Latest version is 1.13.7
+2026-08-21 12:43:02 App is up to date.
+2026-08-21 13:43:01 Checking for update using Github
+2026-08-21 13:43:01 Success.
+2026-08-21 13:43:01 Latest version is 1.13.7
+2026-08-21 13:43:01 App is up to date.
+2026-08-21 14:43:01 Checking for update using Github
+2026-08-21 14:43:01 Success.
+2026-08-21 14:43:01 Latest version is 1.13.7
+2026-08-21 14:43:01 App is up to date.
+2026-08-21 15:43:01 Checking for update using Github
+2026-08-21 15:43:01 Success.
+2026-08-21 15:43:01 Latest version is 1.13.7
+2026-08-21 15:43:01 App is up to date.
+2026-08-21 16:43:01 Checking for update using Github
+2026-08-21 16:43:01 Success.
+2026-08-21 16:43:01 Latest version is 1.13.7
+2026-08-21 16:43:01 App is up to date.
+2026-08-21 17:43:01 Checking for update using Github
+2026-08-21 17:43:01 Success.
+2026-08-21 17:43:01 Latest version is 1.13.7
+2026-08-21 17:43:01 App is up to date.
+2026-08-21 18:43:01 Checking for update using Github
+2026-08-21 18:43:01 Success.
+2026-08-21 18:43:01 Latest version is 1.13.7
+2026-08-21 18:43:01 App is up to date.
+2026-08-21 19:43:01 Checking for update using Github
+2026-08-21 19:43:01 Success.
+2026-08-21 19:43:01 Latest version is 1.13.7
+2026-08-21 19:43:01 App is up to date.
+2026-08-21 20:43:01 Checking for update using Github
+2026-08-21 20:43:01 Success.
+2026-08-21 20:43:01 Latest version is 1.13.7
+2026-08-21 20:43:01 App is up to date.
+2026-08-21 21:43:01 Checking for update using Github
+2026-08-21 21:43:01 Success.
+2026-08-21 21:43:01 Latest version is 1.13.7
+2026-08-21 21:43:01 App is up to date.
+2026-08-21 22:43:01 Checking for update using Github
+2026-08-21 22:43:02 Success.
+2026-08-21 22:43:02 Latest version is 1.13.7
+2026-08-21 22:43:02 App is up to date.
+2026-08-21 23:43:01 Checking for update using Github
+2026-08-21 23:43:02 Success.
+2026-08-21 23:43:02 Latest version is 1.13.7
+2026-08-21 23:43:02 App is up to date.
+2026-08-22 00:43:02 Checking for update using Github
+2026-08-22 00:43:02 Success.
+2026-08-22 00:43:02 Latest version is 1.13.7
+2026-08-22 00:43:02 App is up to date.
+2026-08-22 01:43:02 Checking for update using Github
+2026-08-22 01:43:02 Success.
+2026-08-22 01:43:02 Latest version is 1.13.7
+2026-08-22 01:43:02 App is up to date.
+2026-08-22 02:43:02 Checking for update using Github
+2026-08-22 02:43:02 Success.
+2026-08-22 02:43:02 Latest version is 1.13.7
+2026-08-22 02:43:02 App is up to date.
+2026-08-22 03:43:02 Checking for update using Github
+2026-08-22 03:43:02 Success.
+2026-08-22 03:43:02 Latest version is 1.13.7
+2026-08-22 03:43:02 App is up to date.
+2026-08-22 04:43:02 Checking for update using Github
+2026-08-22 04:43:02 Success.
+2026-08-22 04:43:02 Latest version is 1.13.7
+2026-08-22 04:43:02 App is up to date.
+2026-08-22 15:36:15 Checking for update using Github
+2026-08-22 15:36:15 Success.
+2026-08-22 15:36:15 Latest version is 1.13.7
+2026-08-22 15:36:15 App is up to date.
+2026-08-22 16:36:15 Checking for update using Github
+2026-08-22 16:36:15 Success.
+2026-08-22 16:36:15 Latest version is 1.13.7
+2026-08-22 16:36:15 App is up to date.
+2026-08-22 17:36:15 Checking for update using Github
+2026-08-22 17:36:15 Success.
+2026-08-22 17:36:15 Latest version is 1.13.7
+2026-08-22 17:36:15 App is up to date.
+2026-08-22 18:36:15 Checking for update using Github
+2026-08-22 18:36:15 Success.
+2026-08-22 18:36:15 Latest version is 1.13.7
+2026-08-22 18:36:15 App is up to date.
+2026-08-22 19:36:15 Checking for update using Github
+2026-08-22 19:36:27 Success.
+2026-08-22 19:36:27 Latest version is 1.13.7
+2026-08-22 19:36:27 App is up to date.
+2026-08-22 20:36:15 Checking for update using Github
+2026-08-22 20:36:16 Success.
+2026-08-22 20:36:16 Latest version is 1.13.7
+2026-08-22 20:36:16 App is up to date.
+2026-08-22 21:36:15 Checking for update using Github
+2026-08-22 21:36:15 Success.
+2026-08-22 21:36:15 Latest version is 1.13.7
+2026-08-22 21:36:15 App is up to date.
+2026-08-22 23:43:54 Checking for update using Github
+2026-08-22 23:43:54 Success.
+2026-08-22 23:43:54 Latest version is 1.13.7
+2026-08-22 23:43:54 App is up to date.
+2026-08-23 00:43:54 Checking for update using Github
+2026-08-23 00:43:54 Success.
+2026-08-23 00:43:54 Latest version is 1.13.7
+2026-08-23 00:43:54 App is up to date.
+2026-08-23 01:43:54 Checking for update using Github
+2026-08-23 01:43:54 Success.
+2026-08-23 01:43:54 Latest version is 1.13.7
+2026-08-23 01:43:54 App is up to date.
+2026-08-23 02:43:54 Checking for update using Github
+2026-08-23 02:43:55 Success.
+2026-08-23 02:43:55 Latest version is 1.13.7
+2026-08-23 02:43:55 App is up to date.
+2026-08-23 03:43:54 Checking for update using Github
+2026-08-23 03:43:55 Success.
+2026-08-23 03:43:55 Latest version is 1.13.7
+2026-08-23 03:43:55 App is up to date.
+2026-08-23 04:43:54 Checking for update using Github
+2026-08-23 04:43:55 Success.
+2026-08-23 04:43:55 Latest version is 1.13.7
+2026-08-23 04:43:55 App is up to date.
+2026-08-23 05:43:55 Checking for update using Github
+2026-08-23 05:43:55 Success.
+2026-08-23 05:43:55 Latest version is 1.13.7
+2026-08-23 05:43:55 App is up to date.
+2026-08-23 17:24:48 Checking for update using Github
+2026-08-23 17:24:49 Success.
+2026-08-23 17:24:49 Latest version is 1.13.7
+2026-08-23 17:24:49 App is up to date.
+2026-08-23 18:24:49 Checking for update using Github
+2026-08-23 18:24:49 Success.
+2026-08-23 18:24:49 Latest version is 1.13.7
+2026-08-23 18:24:49 App is up to date.
+2026-08-23 19:24:49 Checking for update using Github
+2026-08-23 19:24:49 Success.
+2026-08-23 19:24:49 Latest version is 1.13.7
+2026-08-23 19:24:49 App is up to date.
+2026-08-23 20:24:49 Checking for update using Github
+2026-08-23 20:24:50 Success.
+2026-08-23 20:24:50 Latest version is 1.13.7
+2026-08-23 20:24:50 App is up to date.
+2026-08-23 21:24:49 Checking for update using Github
+2026-08-23 21:24:49 Success.
+2026-08-23 21:24:49 Latest version is 1.13.7
+2026-08-23 21:24:49 App is up to date.
+2026-08-23 22:24:49 Checking for update using Github
+2026-08-23 22:24:49 Success.
+2026-08-23 22:24:49 Latest version is 1.13.7
+2026-08-23 22:24:49 App is up to date.
+2026-08-23 23:24:49 Checking for update using Github
+2026-08-23 23:24:49 Success.
+2026-08-23 23:24:49 Latest version is 1.13.7
+2026-08-23 23:24:49 App is up to date.
+2026-08-24 00:24:49 Checking for update using Github
+2026-08-24 00:24:50 Success.
+2026-08-24 00:24:50 Latest version is 1.13.7
+2026-08-24 00:24:50 App is up to date.
+2026-08-24 01:24:49 Checking for update using Github
+2026-08-24 01:24:49 Success.
+2026-08-24 01:24:49 Latest version is 1.13.7
+2026-08-24 01:24:49 App is up to date.
+2026-08-24 02:24:49 Checking for update using Github
+2026-08-24 02:24:50 Success.
+2026-08-24 02:24:50 Latest version is 1.13.7
+2026-08-24 02:24:50 App is up to date.
+2026-08-24 03:24:50 Checking for update using Github
+2026-08-24 03:24:51 Success.
+2026-08-24 03:24:51 Latest version is 1.13.7
+2026-08-24 03:24:51 App is up to date.
+2026-08-24 21:43:40 Loaded updated app package /home/abubakr/.config/obsidian/obsidian-1.13.7.asar
+2026-08-24 21:43:43 Checking for update using Github
+2026-08-24 21:43:44 Success.
+2026-08-24 21:43:44 Latest version is 1.13.7
+2026-08-24 21:43:44 App is up to date.
+2026-08-24 22:43:39 Checking for update using Github
+2026-08-24 22:43:39 Success.
+2026-08-24 22:43:39 Latest version is 1.13.7
+2026-08-24 22:43:39 App is up to date.
+2026-08-24 23:43:39 Checking for update using Github
+2026-08-24 23:43:40 Success.
+2026-08-24 23:43:40 Latest version is 1.13.7
+2026-08-24 23:43:40 App is up to date.
+2026-08-25 00:43:39 Checking for update using Github
+2026-08-25 00:43:39 Success.
+2026-08-25 00:43:39 Latest version is 1.13.7
+2026-08-25 00:43:39 App is up to date.
+2026-08-25 01:43:39 Checking for update using Github
+2026-08-25 01:43:39 Success.
+2026-08-25 01:43:39 Latest version is 1.13.7
+2026-08-25 01:43:39 App is up to date.
+2026-08-25 02:43:39 Checking for update using Github
+2026-08-25 02:43:39 Success.
+2026-08-25 02:43:39 Latest version is 1.13.7
+2026-08-25 02:43:39 App is up to date.
+2026-08-25 03:36:31 Loaded updated app package /home/abubakr/.config/obsidian/obsidian-1.13.7.asar
+2026-08-25 03:36:33 Checking for update using Github
+2026-08-25 03:36:33 Success.
+2026-08-25 03:36:33 Latest version is 1.13.7
+2026-08-25 03:36:33 App is up to date.
+2026-08-25 15:10:59 Checking for update using Github
+2026-08-25 15:10:59 Success.
+2026-08-25 15:10:59 Latest version is 1.13.7
+2026-08-25 15:10:59 App is up to date.
+2026-08-25 16:10:59 Checking for update using Github
+2026-08-25 16:11:09 Success.
+2026-08-25 16:11:09 Latest version is 1.13.7
+2026-08-25 16:11:09 App is up to date.
+2026-08-25 17:10:59 Checking for update using Github
+2026-08-25 17:11:00 Success.
+2026-08-25 17:11:00 Latest version is 1.13.7
+2026-08-25 17:11:00 App is up to date.
+2026-08-25 18:11:00 Checking for update using Github
+2026-08-25 18:11:00 Success.
+2026-08-25 18:11:00 Latest version is 1.13.7
+2026-08-25 18:11:00 App is up to date.
+2026-08-25 19:11:00 Checking for update using Github
+2026-08-25 19:11:00 Success.
+2026-08-25 19:11:00 Latest version is 1.13.7
+2026-08-25 19:11:00 App is up to date.
+2026-08-25 20:11:00 Checking for update using Github
+2026-08-25 20:11:05 Success.
+2026-08-25 20:11:05 Latest version is 1.13.7
+2026-08-25 20:11:05 App is up to date.
+2026-08-25 21:11:00 Checking for update using Github
+2026-08-25 21:11:00 Success.
+2026-08-25 21:11:00 Latest version is 1.13.7
+2026-08-25 21:11:00 App is up to date.
+2026-08-25 22:11:00 Checking for update using Github
+2026-08-25 22:11:00 Success.
+2026-08-25 22:11:00 Latest version is 1.13.7
+2026-08-25 22:11:00 App is up to date.
+2026-08-25 23:11:00 Checking for update using Github
+2026-08-25 23:11:00 Success.
+2026-08-25 23:11:00 Latest version is 1.13.7
+2026-08-25 23:11:00 App is up to date.
+2026-08-26 00:11:00 Checking for update using Github
+2026-08-26 00:11:00 Success.
+2026-08-26 00:11:00 Latest version is 1.13.7
+2026-08-26 00:11:00 App is up to date.
+2026-08-26 01:11:00 Checking for update using Github
+2026-08-26 01:11:00 Success.
+2026-08-26 01:11:00 Latest version is 1.13.7
+2026-08-26 01:11:00 App is up to date.
+2026-08-26 02:11:00 Checking for update using Github
+2026-08-26 02:11:00 Success.
+2026-08-26 02:11:00 Latest version is 1.13.7
+2026-08-26 02:11:00 App is up to date.
+2026-08-26 03:11:00 Checking for update using Github
+2026-08-26 03:11:00 Success.
+2026-08-26 03:11:00 Latest version is 1.13.7
+2026-08-26 03:11:00 App is up to date.
+2026-08-26 15:39:58 Checking for update using Github
+2026-08-26 15:39:58 Success.
+2026-08-26 15:39:58 Latest version is 1.13.7
+2026-08-26 15:39:58 App is up to date.
+2026-08-26 16:39:58 Checking for update using Github
+2026-08-26 16:39:58 Success.
+2026-08-26 16:39:58 Latest version is 1.13.7
+2026-08-26 16:39:58 App is up to date.
+2026-08-26 17:39:58 Checking for update using Github
+2026-08-26 17:39:58 Success.
+2026-08-26 17:39:58 Latest version is 1.13.7
+2026-08-26 17:39:58 App is up to date.
+2026-08-26 18:39:58 Checking for update using Github
+2026-08-26 18:39:58 Success.
+2026-08-26 18:39:58 Latest version is 1.13.7
+2026-08-26 18:39:58 App is up to date.
+2026-08-26 19:39:58 Checking for update using Github
+2026-08-26 19:39:58 Success.
+2026-08-26 19:39:58 Latest version is 1.13.7
+2026-08-26 19:39:58 App is up to date.
+2026-08-26 20:39:58 Checking for update using Github
+2026-08-26 20:39:59 Success.
+2026-08-26 20:39:59 Latest version is 1.13.7
+2026-08-26 20:39:59 App is up to date.
+2026-08-26 21:39:59 Checking for update using Github
+2026-08-26 21:39:59 Success.
+2026-08-26 21:39:59 Latest version is 1.13.7
+2026-08-26 21:39:59 App is up to date.
+2026-08-26 22:39:59 Checking for update using Github
+2026-08-26 22:39:59 Success.
+2026-08-26 22:39:59 Latest version is 1.13.7
+2026-08-26 22:39:59 App is up to date.
+2026-08-26 23:39:59 Checking for update using Github
+2026-08-26 23:39:59 Success.
+2026-08-26 23:39:59 Latest version is 1.13.7
+2026-08-26 23:39:59 App is up to date.
+2026-08-27 00:39:59 Checking for update using Github
+2026-08-27 00:39:59 Success.
+2026-08-27 00:39:59 Latest version is 1.13.7
+2026-08-27 00:39:59 App is up to date.
+2026-08-27 01:39:59 Checking for update using Github
+2026-08-27 01:39:59 Success.
+2026-08-27 01:39:59 Latest version is 1.13.7
+2026-08-27 01:39:59 App is up to date.
+2026-08-27 02:39:59 Checking for update using Github
+2026-08-27 02:39:59 Success.
+2026-08-27 02:39:59 Latest version is 1.13.7
+2026-08-27 02:39:59 App is up to date.
+2026-08-27 03:39:59 Checking for update using Github
+2026-08-27 03:39:59 Success.
+2026-08-27 03:39:59 Latest version is 1.13.7
+2026-08-27 03:39:59 App is up to date.
+2026-08-27 15:02:08 Checking for update using Github
+2026-08-27 15:02:09 Success.
+2026-08-27 15:02:09 Latest version is 1.13.7
+2026-08-27 15:02:09 App is up to date.
+2026-08-27 16:02:09 Checking for update using Github
+2026-08-27 16:02:09 Success.
+2026-08-27 16:02:09 Latest version is 1.13.7
+2026-08-27 16:02:09 App is up to date.
+2026-08-27 17:02:09 Checking for update using Github
+2026-08-27 17:02:09 Success.
+2026-08-27 17:02:09 Latest version is 1.13.7
+2026-08-27 17:02:09 App is up to date.
+2026-08-27 18:02:09 Checking for update using Github
+2026-08-27 18:02:09 Success.
+2026-08-27 18:02:09 Latest version is 1.13.7
+2026-08-27 18:02:09 App is up to date.
+2026-08-27 19:02:09 Checking for update using Github
+2026-08-27 19:02:09 Success.
+2026-08-27 19:02:09 Latest version is 1.13.7
+2026-08-27 19:02:09 App is up to date.
+2026-08-27 20:02:09 Checking for update using Github
+2026-08-27 20:02:09 Success.
+2026-08-27 20:02:09 Latest version is 1.13.7
+2026-08-27 20:02:09 App is up to date.
+2026-08-27 21:02:09 Checking for update using Github
+2026-08-27 21:02:09 Success.
+2026-08-27 21:02:09 Latest version is 1.13.7
+2026-08-27 21:02:09 App is up to date.
+2026-08-28 01:37:27 Checking for update using Github
+2026-08-28 01:37:29 Success.
+2026-08-28 01:37:29 Latest version is 1.13.7
+2026-08-28 01:37:29 App is up to date.
+2026-08-28 02:37:27 Checking for update using Github
+2026-08-28 02:37:27 Success.
+2026-08-28 02:37:27 Latest version is 1.13.7
+2026-08-28 02:37:27 App is up to date.
+2026-08-28 03:37:27 Checking for update using Github
+2026-08-28 03:37:27 Success.
+2026-08-28 03:37:27 Latest version is 1.13.7
+2026-08-28 03:37:27 App is up to date.
+2026-08-28 13:42:33 Checking for update using Github
+2026-08-28 13:42:33 Success.
+2026-08-28 13:42:33 Latest version is 1.13.7
+2026-08-28 13:42:33 App is up to date.
+2026-08-28 14:42:33 Checking for update using Github
+2026-08-28 14:42:33 Success.
+2026-08-28 14:42:33 Latest version is 1.13.7
+2026-08-28 14:42:33 App is up to date.
+2026-08-28 15:42:33 Checking for update using Github
+2026-08-28 15:42:33 Success.
+2026-08-28 15:42:33 Latest version is 1.13.7
+2026-08-28 15:42:33 App is up to date.
+2026-08-28 16:42:33 Checking for update using Github
+2026-08-28 16:42:33 Success.
+2026-08-28 16:42:33 Latest version is 1.13.7
+2026-08-28 16:42:33 App is up to date.
+2026-08-28 17:42:33 Checking for update using Github
+2026-08-28 17:42:34 Success.
+2026-08-28 17:42:34 Latest version is 1.13.7
+2026-08-28 17:42:34 App is up to date.
+2026-08-28 18:42:33 Checking for update using Github
+2026-08-28 18:42:33 Success.
+2026-08-28 18:42:33 Latest version is 1.13.7
+2026-08-28 18:42:33 App is up to date.
+2026-08-28 19:42:33 Checking for update using Github
+2026-08-28 19:42:34 Success.
+2026-08-28 19:42:34 Latest version is 1.13.7
+2026-08-28 19:42:34 App is up to date.
+2026-08-28 20:42:33 Checking for update using Github
+2026-08-28 20:42:34 Success.
+2026-08-28 20:42:34 Latest version is 1.13.7
+2026-08-28 20:42:34 App is up to date.
+2026-08-28 21:42:33 Checking for update using Github
+2026-08-28 21:42:34 Success.
+2026-08-28 21:42:34 Latest version is 1.13.7
+2026-08-28 21:42:34 App is up to date.
+2026-08-28 22:42:33 Checking for update using Github
+2026-08-28 22:42:34 Success.
+2026-08-28 22:42:34 Latest version is 1.13.7
+2026-08-28 22:42:34 App is up to date.
+2026-08-28 23:42:34 Checking for update using Github
+2026-08-28 23:42:34 Success.
+2026-08-28 23:42:34 Latest version is 1.13.7
+2026-08-28 23:42:34 App is up to date.
+2026-08-29 00:42:34 Checking for update using Github
+2026-08-29 00:42:34 Success.
+2026-08-29 00:42:34 Latest version is 1.13.7
+2026-08-29 00:42:34 App is up to date.
+2026-08-29 01:42:34 Checking for update using Github
+2026-08-29 01:42:34 Success.
+2026-08-29 01:42:34 Latest version is 1.13.7
+2026-08-29 01:42:34 App is up to date.
+2026-08-29 02:42:34 Checking for update using Github
+2026-08-29 02:42:34 Success.
+2026-08-29 02:42:34 Latest version is 1.13.7
+2026-08-29 02:42:34 App is up to date.
+2026-08-29 03:42:34 Checking for update using Github
+2026-08-29 03:42:34 Success.
+2026-08-29 03:42:34 Latest version is 1.13.7
+2026-08-29 03:42:34 App is up to date.
+2026-08-29 15:10:20 Checking for update using Github
+2026-08-29 15:10:20 Success.
+2026-08-29 15:10:20 Latest version is 1.13.7
+2026-08-29 15:10:20 App is up to date.
+2026-08-29 16:10:20 Checking for update using Github
+2026-08-29 16:10:20 Success.
+2026-08-29 16:10:20 Latest version is 1.13.7
+2026-08-29 16:10:20 App is up to date.
+2026-08-29 17:10:20 Checking for update using Github
+2026-08-29 17:10:21 Success.
+2026-08-29 17:10:21 Latest version is 1.13.7
+2026-08-29 17:10:21 App is up to date.
+2026-08-29 18:10:20 Checking for update using Github
+2026-08-29 18:10:21 Success.
+2026-08-29 18:10:21 Latest version is 1.13.7
+2026-08-29 18:10:21 App is up to date.
+2026-08-29 19:10:20 Checking for update using Github
+2026-08-29 19:10:21 Success.
+2026-08-29 19:10:21 Latest version is 1.13.7
+2026-08-29 19:10:21 App is up to date.
+2026-08-29 20:10:21 Checking for update using Github
+2026-08-29 20:10:21 Success.
+2026-08-29 20:10:21 Latest version is 1.13.7
+2026-08-29 20:10:21 App is up to date.
+2026-08-30 19:10:32 Checking for update using Github
+2026-08-30 19:10:33 Success.
+2026-08-30 19:10:33 Latest version is 1.13.7
+2026-08-30 19:10:33 App is up to date.
+2026-08-30 20:10:33 Checking for update using Github
+2026-08-30 20:10:33 Success.
+2026-08-30 20:10:33 Latest version is 1.13.7
+2026-08-30 20:10:33 App is up to date.
+2026-08-30 21:10:33 Checking for update using Github
+2026-08-30 21:10:34 Success.
+2026-08-30 21:10:34 Latest version is 1.13.7
+2026-08-30 21:10:34 App is up to date.
+2026-08-30 22:10:33 Checking for update using Github
+2026-08-30 22:10:33 Success.
+2026-08-30 22:10:33 Latest version is 1.13.7
+2026-08-30 22:10:33 App is up to date.
+2026-08-30 23:10:33 Checking for update using Github
+2026-08-30 23:10:33 Success.
+2026-08-30 23:10:33 Latest version is 1.13.7
+2026-08-30 23:10:33 App is up to date.
+2026-08-31 00:10:33 Checking for update using Github
+2026-08-31 00:10:33 Success.
+2026-08-31 00:10:33 Latest version is 1.13.7
+2026-08-31 00:10:33 App is up to date.
+2026-08-31 01:10:33 Checking for update using Github
+2026-08-31 01:10:33 Success.
+2026-08-31 01:10:33 Latest version is 1.13.7
+2026-08-31 01:10:33 App is up to date.
+2026-08-31 02:10:33 Checking for update using Github
+2026-08-31 02:10:33 Success.
+2026-08-31 02:10:33 Latest version is 1.13.7
+2026-08-31 02:10:33 App is up to date.
+2026-08-31 03:10:33 Checking for update using Github
+2026-08-31 03:10:33 Success.
+2026-08-31 03:10:33 Latest version is 1.13.7
+2026-08-31 03:10:33 App is up to date.
+2026-08-31 04:10:33 Checking for update using Github
+2026-08-31 04:10:33 Success.
+2026-08-31 04:10:33 Latest version is 1.13.7
+2026-08-31 04:10:33 App is up to date.
+2026-08-31 18:31:29 Checking for update using Github
+2026-08-31 18:31:29 Success.
+2026-08-31 18:31:29 Latest version is 1.13.7
+2026-08-31 18:31:29 App is up to date.
+2026-08-31 19:31:29 Checking for update using Github
+2026-08-31 19:31:29 Success.
+2026-08-31 19:31:29 Latest version is 1.13.7
+2026-08-31 19:31:29 App is up to date.
+2026-08-31 20:31:29 Checking for update using Github
+2026-08-31 20:31:29 Success.
+2026-08-31 20:31:29 Latest version is 1.13.7
+2026-08-31 20:31:29 App is up to date.
+2026-08-31 21:31:29 Checking for update using Github
+2026-08-31 21:31:29 Success.
+2026-08-31 21:31:29 Latest version is 1.13.7
+2026-08-31 21:31:29 App is up to date.
+2026-08-31 22:31:29 Checking for update using Github
+2026-08-31 22:31:30 Success.
+2026-08-31 22:31:30 Latest version is 1.13.7
+2026-08-31 22:31:30 App is up to date.
+2026-08-31 23:31:29 Checking for update using Github
+2026-08-31 23:31:30 Success.
+2026-08-31 23:31:30 Latest version is 1.13.7
+2026-08-31 23:31:30 App is up to date.
+2026-09-01 00:31:29 Checking for update using Github
+2026-09-01 00:31:30 Success.
+2026-09-01 00:31:30 Latest version is 1.13.7
+2026-09-01 00:31:30 App is up to date.
+2026-09-01 01:31:29 Checking for update using Github
+2026-09-01 01:31:30 Success.
+2026-09-01 01:31:30 Latest version is 1.13.7
+2026-09-01 01:31:30 App is up to date.
+2026-09-01 02:31:30 Checking for update using Github
+2026-09-01 02:31:30 Success.
+2026-09-01 02:31:30 Latest version is 1.13.7
+2026-09-01 02:31:30 App is up to date.
+2026-09-01 03:31:30 Checking for update using Github
+2026-09-01 03:31:30 Success.
+2026-09-01 03:31:30 Latest version is 1.13.7
+2026-09-01 03:31:30 App is up to date.
+2026-09-01 04:31:30 Checking for update using Github
+2026-09-01 04:31:30 Success.
+2026-09-01 04:31:30 Latest version is 1.13.7
+2026-09-01 04:31:30 App is up to date.
+2026-09-01 05:31:30 Checking for update using Github
+2026-09-01 05:31:30 Success.
+2026-09-01 05:31:30 Latest version is 1.13.7
+2026-09-01 05:31:30 App is up to date.
+2026-09-01 06:31:30 Checking for update using Github
+2026-09-01 06:31:30 Success.
+2026-09-01 06:31:30 Latest version is 1.13.7
+2026-09-01 06:31:30 App is up to date.
+2026-09-01 18:33:19 Checking for update using Github
+2026-09-01 18:33:19 Success.
+2026-09-01 18:33:19 Latest version is 1.13.7
+2026-09-01 18:33:19 App is up to date.
+2026-09-01 19:33:19 Checking for update using Github
+2026-09-01 19:33:19 Success.
+2026-09-01 19:33:19 Latest version is 1.13.7
+2026-09-01 19:33:19 App is up to date.
+2026-09-01 20:33:19 Checking for update using Github
+2026-09-01 20:33:19 Success.
+2026-09-01 20:33:19 Latest version is 1.13.7
+2026-09-01 20:33:19 App is up to date.
+2026-09-02 00:03:15 Checking for update using Github
+2026-09-02 00:03:15 Success.
+2026-09-02 00:03:15 Latest version is 1.13.7
+2026-09-02 00:03:15 App is up to date.
+2026-09-02 01:03:15 Checking for update using Github
+2026-09-02 01:03:15 Success.
+2026-09-02 01:03:15 Latest version is 1.13.7
+2026-09-02 01:03:15 App is up to date.
+2026-09-02 02:03:15 Checking for update using Github
+2026-09-02 02:03:15 Success.
+2026-09-02 02:03:15 Latest version is 1.13.7
+2026-09-02 02:03:15 App is up to date.
+2026-09-02 03:03:15 Checking for update using Github
+2026-09-02 03:03:15 Success.
+2026-09-02 03:03:15 Latest version is 1.13.7
+2026-09-02 03:03:15 App is up to date.
+2026-09-02 18:28:30 Checking for update using Github
+2026-09-02 18:28:31 Success.
+2026-09-02 18:28:31 Latest version is 1.13.7
+2026-09-02 18:28:31 App is up to date.
+2026-09-02 19:28:31 Checking for update using Github
+2026-09-02 19:28:31 Success.
+2026-09-02 19:28:31 Latest version is 1.13.7
+2026-09-02 19:28:31 App is up to date.
+2026-09-02 20:28:31 Checking for update using Github
+2026-09-02 20:28:31 Success.
+2026-09-02 20:28:31 Latest version is 1.13.7
+2026-09-02 20:28:31 App is up to date.
+2026-09-02 21:28:31 Checking for update using Github
+2026-09-02 21:28:31 Success.
+2026-09-02 21:28:31 Latest version is 1.13.7
+2026-09-02 21:28:31 App is up to date.
+2026-09-02 22:28:31 Checking for update using Github
+2026-09-02 22:28:31 Success.
+2026-09-02 22:28:31 Latest version is 1.13.7
+2026-09-02 22:28:31 App is up to date.
+2026-09-02 23:28:31 Checking for update using Github
+2026-09-02 23:28:31 Success.
+2026-09-02 23:28:31 Latest version is 1.13.7
+2026-09-02 23:28:31 App is up to date.
+2026-09-03 00:28:31 Checking for update using Github
+2026-09-03 00:28:31 Success.
+2026-09-03 00:28:31 Latest version is 1.13.7
+2026-09-03 00:28:31 App is up to date.
+2026-09-03 01:28:31 Checking for update using Github
+2026-09-03 01:28:31 Success.
+2026-09-03 01:28:31 Latest version is 1.13.7
+2026-09-03 01:28:31 App is up to date.
+2026-09-03 02:28:31 Checking for update using Github
+2026-09-03 02:28:32 Success.
+2026-09-03 02:28:32 Latest version is 1.13.7
+2026-09-03 02:28:32 App is up to date.
+2026-09-03 19:27:34 Checking for update using Github
+2026-09-03 19:27:35 Success.
+2026-09-03 19:27:35 Latest version is 1.13.7
+2026-09-03 19:27:35 App is up to date.
+2026-09-03 20:27:34 Checking for update using Github
+2026-09-03 20:27:35 Success.
+2026-09-03 20:27:35 Latest version is 1.13.7
+2026-09-03 20:27:35 App is up to date.
+2026-09-04 02:07:28 Checking for update using Github
+2026-09-04 02:07:28 Success.
+2026-09-04 02:07:28 Latest version is 1.13.7
+2026-09-04 02:07:28 App is up to date.
+2026-09-04 03:07:28 Checking for update using Github
+2026-09-04 03:07:29 Success.
+2026-09-04 03:07:29 Latest version is 1.13.7
+2026-09-04 03:07:29 App is up to date.
+2026-09-04 14:13:07 Checking for update using Github
+2026-09-04 14:13:08 Success.
+2026-09-04 14:13:08 Latest version is 1.13.7
+2026-09-04 14:13:08 App is up to date.
+2026-09-04 15:13:07 Checking for update using Github
+2026-09-04 15:13:08 Success.
+2026-09-04 15:13:08 Latest version is 1.13.7
+2026-09-04 15:13:08 App is up to date.
+2026-09-04 16:13:07 Checking for update using Github
+2026-09-04 16:13:08 Success.
+2026-09-04 16:13:08 Latest version is 1.13.7
+2026-09-04 16:13:08 App is up to date.
+2026-09-04 17:13:08 Checking for update using Github
+2026-09-04 17:13:08 Success.
+2026-09-04 17:13:08 Latest version is 1.13.7
+2026-09-04 17:13:08 App is up to date.
+2026-09-04 18:13:08 Checking for update using Github
+2026-09-04 18:13:08 Success.
+2026-09-04 18:13:08 Latest version is 1.13.7
+2026-09-04 18:13:08 App is up to date.
+2026-09-04 19:13:08 Checking for update using Github
+2026-09-04 19:13:08 Success.
+2026-09-04 19:13:08 Latest version is 1.13.7
+2026-09-04 19:13:08 App is up to date.
+2026-09-04 20:13:08 Checking for update using Github
+2026-09-04 20:13:08 Success.
+2026-09-04 20:13:08 Latest version is 1.13.7
+2026-09-04 20:13:08 App is up to date.
+2026-09-04 21:13:08 Checking for update using Github
+2026-09-04 21:13:08 Success.
+2026-09-04 21:13:08 Latest version is 1.13.7
+2026-09-04 21:13:08 App is up to date.
+2026-09-04 22:13:08 Checking for update using Github
+2026-09-04 22:13:08 Success.
+2026-09-04 22:13:08 Latest version is 1.13.7
+2026-09-04 22:13:08 App is up to date.
+2026-09-04 23:13:08 Checking for update using Github
+2026-09-04 23:13:08 Success.
+2026-09-04 23:13:08 Latest version is 1.13.7
+2026-09-04 23:13:08 App is up to date.
+2026-09-05 00:13:08 Checking for update using Github
+2026-09-05 00:13:09 Success.
+2026-09-05 00:13:09 Latest version is 1.13.7
+2026-09-05 00:13:09 App is up to date.
+2026-09-05 01:13:08 Checking for update using Github
+2026-09-05 01:13:09 Success.
+2026-09-05 01:13:09 Latest version is 1.13.7
+2026-09-05 01:13:09 App is up to date.
+2026-09-05 02:13:08 Checking for update using Github
+2026-09-05 02:13:09 Success.
+2026-09-05 02:13:09 Latest version is 1.13.7
+2026-09-05 02:13:09 App is up to date.
+2026-09-05 03:13:08 Checking for update using Github
+2026-09-05 03:13:09 Success.
+2026-09-05 03:13:09 Latest version is 1.13.7
+2026-09-05 03:13:09 App is up to date.
+2026-09-05 04:13:08 Checking for update using Github
+2026-09-05 04:13:09 Success.
+2026-09-05 04:13:09 Latest version is 1.13.7
+2026-09-05 04:13:09 App is up to date.
+2026-09-05 05:13:08 Checking for update using Github
+2026-09-05 05:13:09 Success.
+2026-09-05 05:13:09 Latest version is 1.13.7
+2026-09-05 05:13:09 App is up to date.
+2026-09-05 16:20:41 Checking for update using Github
+2026-09-05 16:20:42 Success.
+2026-09-05 16:20:42 Latest version is 1.13.7
+2026-09-05 16:20:42 App is up to date.
+2026-09-05 17:20:41 Checking for update using Github
+2026-09-05 17:20:41 Success.
+2026-09-05 17:20:41 Latest version is 1.13.7
+2026-09-05 17:20:41 App is up to date.
+2026-09-05 18:20:41 Checking for update using Github
+2026-09-05 18:20:41 Success.
+2026-09-05 18:20:41 Latest version is 1.13.7
+2026-09-05 18:20:41 App is up to date.
+2026-09-05 19:20:41 Checking for update using Github
+2026-09-05 19:20:42 Success.
+2026-09-05 19:20:42 Latest version is 1.13.7
+2026-09-05 19:20:42 App is up to date.
+2026-09-05 20:20:41 Checking for update using Github
+2026-09-05 20:20:42 Success.
+2026-09-05 20:20:42 Latest version is 1.13.7
+2026-09-05 20:20:42 App is up to date.
+2026-09-05 21:20:41 Checking for update using Github
+2026-09-05 21:20:42 Success.
+2026-09-05 21:20:42 Latest version is 1.13.7
+2026-09-05 21:20:42 App is up to date.
+2026-09-05 22:20:42 Checking for update using Github
+2026-09-05 22:20:42 Success.
+2026-09-05 22:20:42 Latest version is 1.13.7
+2026-09-05 22:20:42 App is up to date.
+2026-09-06 03:50:12 Checking for update using Github
+2026-09-06 03:50:12 Success.
+2026-09-06 03:50:12 Latest version is 1.13.7
+2026-09-06 03:50:12 App is up to date.
+2026-09-06 15:14:24 Checking for update using Github
+2026-09-06 15:14:25 Success.
+2026-09-06 15:14:25 Latest version is 1.13.7
+2026-09-06 15:14:25 App is up to date.
+2026-09-06 16:14:25 Checking for update using Github
+2026-09-06 16:14:25 Success.
+2026-09-06 16:14:25 Latest version is 1.13.7
+2026-09-06 16:14:25 App is up to date.
+2026-09-06 17:14:25 Checking for update using Github
+2026-09-06 17:14:25 Success.
+2026-09-06 17:14:25 Latest version is 1.13.7
+2026-09-06 17:14:25 App is up to date.
+2026-09-06 18:14:25 Checking for update using Github
+2026-09-06 18:14:25 Success.
+2026-09-06 18:14:25 Latest version is 1.13.7
+2026-09-06 18:14:25 App is up to date.
+2026-09-06 19:14:25 Checking for update using Github
+2026-09-06 19:14:25 Success.
+2026-09-06 19:14:25 Latest version is 1.13.7
+2026-09-06 19:14:25 App is up to date.
+2026-09-06 20:14:25 Checking for update using Github
+2026-09-06 20:14:26 Success.
+2026-09-06 20:14:26 Latest version is 1.13.7
+2026-09-06 20:14:26 App is up to date.
+2026-09-06 21:14:25 Checking for update using Github
+2026-09-06 21:14:25 Success.
+2026-09-06 21:14:25 Latest version is 1.13.7
+2026-09-06 21:14:25 App is up to date.
+2026-09-06 22:14:25 Checking for update using Github
+2026-09-06 22:14:25 Success.
+2026-09-06 22:14:25 Latest version is 1.13.7
+2026-09-06 22:14:25 App is up to date.
+2026-09-06 23:14:25 Checking for update using Github
+2026-09-06 23:14:26 Success.
+2026-09-06 23:14:26 Latest version is 1.13.7
+2026-09-06 23:14:26 App is up to date.
+2026-09-07 00:14:25 Checking for update using Github
+2026-09-07 00:14:26 Success.
+2026-09-07 00:14:26 Latest version is 1.13.7
+2026-09-07 00:14:26 App is up to date.
+2026-09-07 01:14:25 Checking for update using Github
+2026-09-07 01:14:26 Success.
+2026-09-07 01:14:26 Latest version is 1.13.7
+2026-09-07 01:14:26 App is up to date.
+2026-09-07 02:14:25 Checking for update using Github
+2026-09-07 02:14:26 Success.
+2026-09-07 02:14:26 Latest version is 1.13.7
+2026-09-07 02:14:26 App is up to date.
+2026-09-07 03:14:25 Checking for update using Github
+2026-09-07 03:14:26 Success.
+2026-09-07 03:14:26 Latest version is 1.13.7
+2026-09-07 03:14:26 App is up to date.
+2026-09-07 15:19:21 Checking for update using Github
+2026-09-07 15:19:21 Success.
+2026-09-07 15:19:21 Latest version is 1.13.7
+2026-09-07 15:19:21 App is up to date.
+2026-09-07 16:19:21 Checking for update using Github
+2026-09-07 16:19:21 Success.
+2026-09-07 16:19:21 Latest version is 1.13.7
+2026-09-07 16:19:21 App is up to date.
+2026-09-07 17:19:21 Checking for update using Github
+2026-09-07 17:19:21 Success.
+2026-09-07 17:19:21 Latest version is 1.13.7
+2026-09-07 17:19:21 App is up to date.
+2026-09-07 18:19:21 Checking for update using Github
+2026-09-07 18:19:22 Success.
+2026-09-07 18:19:22 Latest version is 1.13.7
+2026-09-07 18:19:22 App is up to date.
+2026-09-07 19:19:21 Checking for update using Github
+2026-09-07 19:19:22 Success.
+2026-09-07 19:19:22 Latest version is 1.13.7
+2026-09-07 19:19:22 App is up to date.
+2026-09-07 20:19:21 Checking for update using Github
+2026-09-07 20:19:22 Success.
+2026-09-07 20:19:22 Latest version is 1.13.7
+2026-09-07 20:19:22 App is up to date.
+2026-09-07 21:19:21 Checking for update using Github
+2026-09-07 21:19:22 Success.
+2026-09-07 21:19:22 Latest version is 1.13.7
+2026-09-07 21:19:22 App is up to date.
+2026-09-08 03:34:07 Checking for update using Github
+2026-09-08 03:34:08 Success.
+2026-09-08 03:34:08 Latest version is 1.13.7
+2026-09-08 03:34:08 App is up to date.
+2026-09-08 14:48:54 Checking for update using Github
+2026-09-08 14:48:54 Success.
+2026-09-08 14:48:54 Latest version is 1.13.7
+2026-09-08 14:48:54 App is up to date.
+2026-09-08 15:48:54 Checking for update using Github
+2026-09-08 15:48:54 Success.
+2026-09-08 15:48:54 Latest version is 1.13.7
+2026-09-08 15:48:54 App is up to date.
+2026-09-08 16:48:54 Checking for update using Github
+2026-09-08 16:48:54 Success.
+2026-09-08 16:48:54 Latest version is 1.13.7
+2026-09-08 16:48:54 App is up to date.
+2026-09-08 17:48:54 Checking for update using Github
+2026-09-08 17:48:54 Success.
+2026-09-08 17:48:54 Latest version is 1.13.7
+2026-09-08 17:48:54 App is up to date.
+2026-09-08 18:48:54 Checking for update using Github
+2026-09-08 18:48:54 Success.
+2026-09-08 18:48:54 Latest version is 1.13.7
+2026-09-08 18:48:54 App is up to date.
+2026-09-08 19:48:54 Checking for update using Github
+2026-09-08 19:48:54 Success.
+2026-09-08 19:48:54 Latest version is 1.13.7
+2026-09-08 19:48:54 App is up to date.
+2026-09-08 20:48:54 Checking for update using Github
+2026-09-08 20:48:54 Success.
+2026-09-08 20:48:54 Latest version is 1.13.7
+2026-09-08 20:48:54 App is up to date.
+2026-09-08 21:48:54 Checking for update using Github
+2026-09-08 21:48:54 Success.
+2026-09-08 21:48:54 Latest version is 1.13.7
+2026-09-08 21:48:54 App is up to date.
+2026-09-08 22:48:54 Checking for update using Github
+2026-09-08 22:48:54 Success.
+2026-09-08 22:48:54 Latest version is 1.13.7
+2026-09-08 22:48:54 App is up to date.
+2026-09-08 23:48:54 Checking for update using Github
+2026-09-08 23:48:54 Success.
+2026-09-08 23:48:54 Latest version is 1.13.7
+2026-09-08 23:48:54 App is up to date.
+2026-09-09 00:48:54 Checking for update using Github
+2026-09-09 00:48:55 Success.
+2026-09-09 00:48:55 Latest version is 1.13.7
+2026-09-09 00:48:55 App is up to date.
+2026-09-09 01:48:54 Checking for update using Github
+2026-09-09 01:48:55 Success.
+2026-09-09 01:48:55 Latest version is 1.13.7
+2026-09-09 01:48:55 App is up to date.
+2026-09-09 10:51:32 Checking for update using Github
+2026-09-09 10:51:32 Success.
+2026-09-09 10:51:32 Latest version is 1.13.7
+2026-09-09 10:51:32 App is up to date.
+2026-09-09 11:51:32 Checking for update using Github
+2026-09-09 11:51:32 Success.
+2026-09-09 11:51:32 Latest version is 1.13.7
+2026-09-09 11:51:32 App is up to date.
+2026-09-09 12:51:32 Checking for update using Github
+2026-09-09 12:51:32 Success.
+2026-09-09 12:51:32 Latest version is 1.13.7
+2026-09-09 12:51:32 App is up to date.
+2026-09-09 13:51:32 Checking for update using Github
+2026-09-09 13:51:32 Success.
+2026-09-09 13:51:32 Latest version is 1.13.7
+2026-09-09 13:51:32 App is up to date.
+2026-09-09 14:51:32 Checking for update using Github
+2026-09-09 14:51:32 Success.
+2026-09-09 14:51:32 Latest version is 1.13.7
+2026-09-09 14:51:32 App is up to date.
+2026-09-09 15:51:32 Checking for update using Github
+2026-09-09 15:51:32 Success.
+2026-09-09 15:51:32 Latest version is 1.13.7
+2026-09-09 15:51:32 App is up to date.
+2026-09-09 16:51:32 Checking for update using Github
+2026-09-09 16:51:33 Success.
+2026-09-09 16:51:33 Latest version is 1.13.7
+2026-09-09 16:51:33 App is up to date.
+2026-09-09 17:51:32 Checking for update using Github
+2026-09-09 17:51:33 Success.
+2026-09-09 17:51:33 Latest version is 1.13.7
+2026-09-09 17:51:33 App is up to date.
+2026-09-09 18:51:32 Checking for update using Github
+2026-09-09 18:51:33 Success.
+2026-09-09 18:51:33 Latest version is 1.13.7
+2026-09-09 18:51:33 App is up to date.
+2026-09-09 19:51:33 Checking for update using Github
+2026-09-09 19:51:33 Success.
+2026-09-09 19:51:33 Latest version is 1.13.7
+2026-09-09 19:51:33 App is up to date.
+2026-09-09 20:51:33 Checking for update using Github
+2026-09-09 20:51:33 Success.
+2026-09-09 20:51:33 Latest version is 1.13.7
+2026-09-09 20:51:33 App is up to date.
+2026-09-10 12:39:49 Checking for update using Github
+2026-09-10 12:39:49 Success.
+2026-09-10 12:39:49 Latest version is 1.13.7
+2026-09-10 12:39:49 App is up to date.
+2026-09-10 13:39:49 Checking for update using Github
+2026-09-10 13:39:49 Success.
+2026-09-10 13:39:49 Latest version is 1.13.7
+2026-09-10 13:39:49 App is up to date.
+2026-09-10 14:39:49 Checking for update using Github
+2026-09-10 14:39:49 Success.
+2026-09-10 14:39:49 Latest version is 1.13.7
+2026-09-10 14:39:49 App is up to date.
+2026-09-10 15:39:49 Checking for update using Github
+2026-09-10 15:39:49 Success.
+2026-09-10 15:39:49 Latest version is 1.13.7
+2026-09-10 15:39:49 App is up to date.
+2026-09-10 16:39:49 Checking for update using Github
+2026-09-10 16:39:49 Success.
+2026-09-10 16:39:49 Latest version is 1.13.7
+2026-09-10 16:39:49 App is up to date.
+2026-09-10 17:39:49 Checking for update using Github
+2026-09-10 17:39:49 Success.
+2026-09-10 17:39:49 Latest version is 1.13.7
+2026-09-10 17:39:49 App is up to date.
+2026-09-10 18:39:49 Checking for update using Github
+2026-09-10 18:39:49 Success.
+2026-09-10 18:39:49 Latest version is 1.13.7
+2026-09-10 18:39:49 App is up to date.
+2026-09-10 19:39:49 Checking for update using Github
+2026-09-10 19:39:49 Success.
+2026-09-10 19:39:49 Latest version is 1.13.7
+2026-09-10 19:39:49 App is up to date.
+2026-09-10 20:39:49 Checking for update using Github
+2026-09-10 20:39:49 Success.
+2026-09-10 20:39:49 Latest version is 1.13.7
+2026-09-10 20:39:49 App is up to date.
+2026-09-10 21:39:49 Checking for update using Github
+2026-09-10 21:39:49 Success.
+2026-09-10 21:39:49 Latest version is 1.13.7
+2026-09-10 21:39:49 App is up to date.
+2026-09-11 01:52:28 Checking for update using Github
+2026-09-11 01:52:29 Success.
+2026-09-11 01:52:29 Latest version is 1.13.7
+2026-09-11 01:52:29 App is up to date.
+2026-09-11 02:52:28 Checking for update using Github
+2026-09-11 02:52:28 Success.
+2026-09-11 02:52:28 Latest version is 1.13.7
+2026-09-11 02:52:28 App is up to date.
+2026-09-11 03:52:29 Checking for update using Github
+2026-09-11 03:52:29 Success.
+2026-09-11 03:52:29 Latest version is 1.13.7
+2026-09-11 03:52:29 App is up to date.
+2026-09-11 14:54:06 Checking for update using Github
+2026-09-11 14:54:06 Success.
+2026-09-11 14:54:06 Latest version is 1.13.7
+2026-09-11 14:54:06 App is up to date.
+2026-09-11 15:54:06 Checking for update using Github
+2026-09-11 15:54:06 Success.
+2026-09-11 15:54:06 Latest version is 1.13.7
+2026-09-11 15:54:06 App is up to date.
+2026-09-11 16:54:06 Checking for update using Github
+2026-09-11 16:54:06 Success.
+2026-09-11 16:54:06 Latest version is 1.13.7
+2026-09-11 16:54:06 App is up to date.
+2026-09-11 17:54:06 Checking for update using Github
+2026-09-11 17:54:06 Success.
+2026-09-11 17:54:06 Latest version is 1.13.7
+2026-09-11 17:54:06 App is up to date.
+2026-09-11 18:54:06 Checking for update using Github
+2026-09-11 18:54:06 Success.
+2026-09-11 18:54:06 Latest version is 1.13.7
+2026-09-11 18:54:06 App is up to date.
+2026-09-11 19:54:06 Checking for update using Github
+2026-09-11 19:54:06 Success.
+2026-09-11 19:54:06 Latest version is 1.13.7
+2026-09-11 19:54:06 App is up to date.
+2026-09-11 20:54:06 Checking for update using Github
+2026-09-11 20:54:07 Success.
+2026-09-11 20:54:07 Latest version is 1.13.7
+2026-09-11 20:54:07 App is up to date.
+2026-09-11 21:54:06 Checking for update using Github
+2026-09-11 21:54:06 Success.
+2026-09-11 21:54:06 Latest version is 1.13.7
+2026-09-11 21:54:06 App is up to date.
+2026-09-11 22:54:06 Checking for update using Github
+2026-09-11 22:54:07 Success.
+2026-09-11 22:54:07 Latest version is 1.13.7
+2026-09-11 22:54:07 App is up to date.
+2026-09-11 23:54:06 Checking for update using Github
+2026-09-11 23:54:07 Success.
+2026-09-11 23:54:07 Latest version is 1.13.7
+2026-09-11 23:54:07 App is up to date.
+2026-09-12 00:54:06 Checking for update using Github
+2026-09-12 00:54:07 Success.
+2026-09-12 00:54:07 Latest version is 1.13.7
+2026-09-12 00:54:07 App is up to date.
+2026-09-12 01:54:07 Checking for update using Github
+2026-09-12 01:54:07 Success.
+2026-09-12 01:54:07 Latest version is 1.13.7
+2026-09-12 01:54:07 App is up to date.
+2026-09-12 02:54:07 Checking for update using Github
+2026-09-12 02:54:07 Success.
+2026-09-12 02:54:07 Latest version is 1.13.7
+2026-09-12 02:54:07 App is up to date.
+2026-09-12 03:54:07 Checking for update using Github
+2026-09-12 03:54:07 Success.
+2026-09-12 03:54:07 Latest version is 1.13.7
+2026-09-12 03:54:07 App is up to date.
+2026-09-12 04:54:07 Checking for update using Github
+2026-09-12 04:54:07 Success.
+2026-09-12 04:54:07 Latest version is 1.13.7
+2026-09-12 04:54:07 App is up to date.
+2026-09-12 15:47:31 Checking for update using Github
+2026-09-12 15:47:31 Success.
+2026-09-12 15:47:31 Latest version is 1.13.7
+2026-09-12 15:47:31 App is up to date.
+2026-09-12 16:47:31 Checking for update using Github
+2026-09-12 16:47:31 Success.
+2026-09-12 16:47:31 Latest version is 1.13.7
+2026-09-12 16:47:31 App is up to date.
+2026-09-12 17:47:31 Checking for update using Github
+2026-09-12 17:47:32 Success.
+2026-09-12 17:47:32 Latest version is 1.13.7
+2026-09-12 17:47:32 App is up to date.
+2026-09-12 18:47:31 Checking for update using Github
+2026-09-12 18:47:32 Success.
+2026-09-12 18:47:32 Latest version is 1.13.7
+2026-09-12 18:47:32 App is up to date.
+2026-09-12 19:47:31 Checking for update using Github
+2026-09-12 19:47:32 Success.
+2026-09-12 19:47:32 Latest version is 1.13.7
+2026-09-12 19:47:32 App is up to date.
+2026-09-12 20:47:31 Checking for update using Github
+2026-09-12 20:47:32 Success.
+2026-09-12 20:47:32 Latest version is 1.13.7
+2026-09-12 20:47:32 App is up to date.
+2026-09-13 00:37:24 Checking for update using Github
+2026-09-13 00:37:24 Success.
+2026-09-13 00:37:24 Latest version is 1.13.7
+2026-09-13 00:37:24 App is up to date.
+2026-09-13 01:37:24 Checking for update using Github
+2026-09-13 01:37:24 Success.
+2026-09-13 01:37:24 Latest version is 1.13.7
+2026-09-13 01:37:24 App is up to date.
+2026-09-13 02:37:24 Checking for update using Github
+2026-09-13 02:37:24 Success.
+2026-09-13 02:37:24 Latest version is 1.13.7
+2026-09-13 02:37:24 App is up to date.
+2026-09-13 03:37:24 Checking for update using Github
+2026-09-13 03:37:25 Success.
+2026-09-13 03:37:25 Latest version is 1.13.7
+2026-09-13 03:37:25 App is up to date.
+2026-09-13 17:08:34 Checking for update using Github
+2026-09-13 17:08:34 Success.
+2026-09-13 17:08:34 Latest version is 1.13.7
+2026-09-13 17:08:34 App is up to date.
+2026-09-13 18:08:34 Checking for update using Github
+2026-09-13 18:08:34 Success.
+2026-09-13 18:08:34 Latest version is 1.13.7
+2026-09-13 18:08:34 App is up to date.
+2026-09-13 19:08:34 Checking for update using Github
+2026-09-13 19:08:34 Success.
+2026-09-13 19:08:34 Latest version is 1.13.7
+2026-09-13 19:08:34 App is up to date.
+2026-09-13 20:08:34 Checking for update using Github
+2026-09-13 20:08:34 Success.
+2026-09-13 20:08:34 Latest version is 1.13.7
+2026-09-13 20:08:34 App is up to date.
+2026-09-13 21:08:34 Checking for update using Github
+2026-09-13 21:08:34 Success.
+2026-09-13 21:08:34 Latest version is 1.13.7
+2026-09-13 21:08:34 App is up to date.
+2026-09-13 22:08:34 Checking for update using Github
+2026-09-13 22:08:34 Success.
+2026-09-13 22:08:34 Latest version is 1.13.7
+2026-09-13 22:08:34 App is up to date.
+2026-09-13 23:08:34 Checking for update using Github
+2026-09-13 23:08:35 Success.
+2026-09-13 23:08:35 Latest version is 1.13.7
+2026-09-13 23:08:35 App is up to date.
+2026-09-14 00:08:34 Checking for update using Github
+2026-09-14 00:08:35 Success.
+2026-09-14 00:08:35 Latest version is 1.13.7
+2026-09-14 00:08:35 App is up to date.
+2026-09-14 01:08:34 Checking for update using Github
+2026-09-14 01:08:35 Success.
+2026-09-14 01:08:35 Latest version is 1.13.7
+2026-09-14 01:08:35 App is up to date.
+2026-09-14 02:08:34 Checking for update using Github
+2026-09-14 02:08:35 Success.
+2026-09-14 02:08:35 Latest version is 1.13.7
+2026-09-14 02:08:35 App is up to date.
+2026-09-14 14:16:06 Checking for update using Github
+2026-09-14 14:16:06 Success.
+2026-09-14 14:16:06 Latest version is 1.13.7
+2026-09-14 14:16:06 App is up to date.
+2026-09-14 15:16:06 Checking for update using Github
+2026-09-14 15:16:06 Success.
+2026-09-14 15:16:06 Latest version is 1.13.7
+2026-09-14 15:16:06 App is up to date.
+2026-09-14 16:16:06 Checking for update using Github
+2026-09-14 16:16:06 Success.
+2026-09-14 16:16:06 Latest version is 1.13.7
+2026-09-14 16:16:06 App is up to date.
+2026-09-14 17:16:06 Checking for update using Github
+2026-09-14 17:16:06 Success.
+2026-09-14 17:16:06 Latest version is 1.13.7
+2026-09-14 17:16:06 App is up to date.
+2026-09-14 18:16:06 Checking for update using Github
+2026-09-14 18:16:06 Success.
+2026-09-14 18:16:06 Latest version is 1.13.7
+2026-09-14 18:16:06 App is up to date.
+2026-09-14 19:16:06 Checking for update using Github
+2026-09-14 19:16:06 Success.
+2026-09-14 19:16:06 Latest version is 1.13.7
+2026-09-14 19:16:06 App is up to date.
+2026-09-14 20:16:06 Checking for update using Github
+2026-09-14 20:16:06 Success.
+2026-09-14 20:16:06 Latest version is 1.13.7
+2026-09-14 20:16:06 App is up to date.
+2026-09-14 21:16:06 Checking for update using Github
+2026-09-14 21:16:07 Success.
+2026-09-14 21:16:07 Latest version is 1.13.7
+2026-09-14 21:16:07 App is up to date.
+2026-09-14 22:16:06 Checking for update using Github
+2026-09-14 22:16:07 Success.
+2026-09-14 22:16:07 Latest version is 1.13.7
+2026-09-14 22:16:07 App is up to date.
+2026-09-14 23:16:06 Checking for update using Github
+2026-09-14 23:16:07 Success.
+2026-09-14 23:16:07 Latest version is 1.13.7
+2026-09-14 23:16:07 App is up to date.
+2026-09-15 00:16:07 Checking for update using Github
+2026-09-15 00:16:07 Success.
+2026-09-15 00:16:07 Latest version is 1.13.7
+2026-09-15 00:16:07 App is up to date.
+2026-09-15 01:16:07 Checking for update using Github
+2026-09-15 01:16:07 Success.
+2026-09-15 01:16:07 Latest version is 1.13.7
+2026-09-15 01:16:07 App is up to date.
+2026-09-15 02:16:07 Checking for update using Github
+2026-09-15 02:16:07 Success.
+2026-09-15 02:16:07 Latest version is 1.13.7
+2026-09-15 02:16:07 App is up to date.
+2026-09-15 03:16:07 Checking for update using Github
+2026-09-15 03:16:07 Success.
+2026-09-15 03:16:07 Latest version is 1.13.7
+2026-09-15 03:16:07 App is up to date.
+2026-09-15 04:16:07 Checking for update using Github
+2026-09-15 04:16:07 Success.
+2026-09-15 04:16:07 Latest version is 1.13.7
+2026-09-15 04:16:07 App is up to date.
+2026-09-15 15:52:23 Checking for update using Github
+2026-09-15 15:52:24 Success.
+2026-09-15 15:52:24 Latest version is 1.13.7
+2026-09-15 15:52:24 App is up to date.
+2026-09-15 16:52:23 Checking for update using Github
+2026-09-15 16:52:24 Success.
+2026-09-15 16:52:24 Latest version is 1.13.7
+2026-09-15 16:52:24 App is up to date.
+2026-09-15 17:52:24 Checking for update using Github
+2026-09-15 17:52:24 Success.
+2026-09-15 17:52:24 Latest version is 1.13.7
+2026-09-15 17:52:24 App is up to date.
+2026-09-15 18:52:24 Checking for update using Github
+2026-09-15 18:52:24 Success.
+2026-09-15 18:52:24 Latest version is 1.13.7
+2026-09-15 18:52:24 App is up to date.
+2026-09-15 19:52:24 Checking for update using Github
+2026-09-15 19:52:24 Success.
+2026-09-15 19:52:24 Latest version is 1.13.7
+2026-09-15 19:52:24 App is up to date.
+2026-09-15 20:52:24 Checking for update using Github
+2026-09-15 20:52:24 Success.
+2026-09-15 20:52:24 Latest version is 1.13.7
+2026-09-15 20:52:24 App is up to date.
+2026-09-15 21:52:24 Checking for update using Github
+2026-09-15 21:52:24 Success.
+2026-09-15 21:52:24 Latest version is 1.13.7
+2026-09-15 21:52:24 App is up to date.
+2026-09-15 22:52:24 Checking for update using Github
+2026-09-15 22:52:24 Success.
+2026-09-15 22:52:24 Latest version is 1.13.7
+2026-09-15 22:52:24 App is up to date.
+2026-09-15 23:52:24 Checking for update using Github
+2026-09-15 23:52:24 Success.
+2026-09-15 23:52:24 Latest version is 1.13.7
+2026-09-15 23:52:24 App is up to date.
+2026-09-16 00:52:24 Checking for update using Github
+2026-09-16 00:52:24 Success.
+2026-09-16 00:52:24 Latest version is 1.13.7
+2026-09-16 00:52:24 App is up to date.
+2026-09-16 01:52:24 Checking for update using Github
+2026-09-16 01:52:24 Success.
+2026-09-16 01:52:24 Latest version is 1.13.7
+2026-09-16 01:52:24 App is up to date.
+2026-09-16 02:52:24 Checking for update using Github
+2026-09-16 02:52:24 Success.
+2026-09-16 02:52:24 Latest version is 1.13.7
+2026-09-16 02:52:24 App is up to date.
+2026-09-16 03:52:24 Checking for update using Github
+2026-09-16 03:52:24 Success.
+2026-09-16 03:52:24 Latest version is 1.13.7
+2026-09-16 03:52:24 App is up to date.
+2026-09-16 15:11:58 Checking for update using Github
+2026-09-16 15:11:58 Success.
+2026-09-16 15:11:58 Latest version is 1.13.7
+2026-09-16 15:11:58 App is up to date.
+2026-09-16 16:11:58 Checking for update using Github
+2026-09-16 16:11:58 Success.
+2026-09-16 16:11:58 Latest version is 1.13.7
+2026-09-16 16:11:58 App is up to date.
+2026-09-16 17:11:58 Checking for update using Github
+2026-09-16 17:11:58 Success.
+2026-09-16 17:11:58 Latest version is 1.13.7
+2026-09-16 17:11:58 App is up to date.
+2026-09-16 18:11:58 Checking for update using Github
+2026-09-16 18:11:58 Success.
+2026-09-16 18:11:58 Latest version is 1.13.7
+2026-09-16 18:11:58 App is up to date.
+2026-09-16 19:11:58 Checking for update using Github
+2026-09-16 19:11:58 Success.
+2026-09-16 19:11:58 Latest version is 1.13.7
+2026-09-16 19:11:58 App is up to date.
+2026-09-16 20:11:58 Checking for update using Github
+2026-09-16 20:11:59 Success.
+2026-09-16 20:11:59 Latest version is 1.13.7
+2026-09-16 20:11:59 App is up to date.
+2026-09-17 00:03:18 Checking for update using Github
+2026-09-17 00:03:19 Success.
+2026-09-17 00:03:19 Latest version is 1.13.7
+2026-09-17 00:03:19 App is up to date.
+2026-09-17 01:03:19 Checking for update using Github
+2026-09-17 01:03:19 Success.
+2026-09-17 01:03:19 Latest version is 1.13.7
+2026-09-17 01:03:19 App is up to date.
+2026-09-17 02:03:19 Checking for update using Github
+2026-09-17 02:03:19 Success.
+2026-09-17 02:03:19 Latest version is 1.13.7
+2026-09-17 02:03:19 App is up to date.
+2026-09-17 03:03:19 Checking for update using Github
+2026-09-17 03:03:19 Success.
+2026-09-17 03:03:19 Latest version is 1.13.7
+2026-09-17 03:03:19 App is up to date.
+2026-09-17 16:58:41 Checking for update using Github
+2026-09-17 16:58:43 Failed to check for update using Github (net::ERR_NETWORK_CHANGED)
+2026-09-17 16:58:43 Checking for update using obsidian.md
+2026-09-17 16:58:44 Failed to check for update using obsidian.md (net::ERR_NETWORK_CHANGED)
+2026-09-17 17:58:41 Checking for update using Github
+2026-09-17 17:58:42 Success.
+2026-09-17 17:58:42 Latest version is 1.13.7
+2026-09-17 17:58:42 App is up to date.
+2026-09-17 18:58:41 Checking for update using Github
+2026-09-17 18:58:42 Success.
+2026-09-17 18:58:42 Latest version is 1.13.7
+2026-09-17 18:58:42 App is up to date.
+2026-09-17 19:58:41 Checking for update using Github
+2026-09-17 19:58:42 Success.
+2026-09-17 19:58:42 Latest version is 1.13.7
+2026-09-17 19:58:42 App is up to date.
+2026-09-17 20:58:41 Checking for update using Github
+2026-09-17 20:58:42 Success.
+2026-09-17 20:58:42 Latest version is 1.13.7
+2026-09-17 20:58:42 App is up to date.
+2026-09-17 21:58:41 Checking for update using Github
+2026-09-17 21:58:43 Success.
+2026-09-17 21:58:43 Latest version is 1.13.7
+2026-09-17 21:58:43 App is up to date.
+2026-09-17 22:58:41 Checking for update using Github
+2026-09-17 22:58:42 Success.
+2026-09-17 22:58:42 Latest version is 1.13.7
+2026-09-17 22:58:42 App is up to date.
+2026-09-17 23:58:42 Checking for update using Github
+2026-09-17 23:58:43 Success.
+2026-09-17 23:58:43 Latest version is 1.13.7
+2026-09-17 23:58:43 App is up to date.
+2026-09-18 00:58:42 Checking for update using Github
+2026-09-18 00:58:42 Success.
+2026-09-18 00:58:42 Latest version is 1.13.7
+2026-09-18 00:58:42 App is up to date.
+2026-09-18 01:58:42 Checking for update using Github
+2026-09-18 01:58:42 Success.
+2026-09-18 01:58:42 Latest version is 1.13.7
+2026-09-18 01:58:42 App is up to date.
+2026-09-18 02:58:42 Checking for update using Github
+2026-09-18 02:58:42 Success.
+2026-09-18 02:58:42 Latest version is 1.13.7
+2026-09-18 02:58:42 App is up to date.
+2026-09-18 03:58:42 Checking for update using Github
+2026-09-18 03:58:42 Success.
+2026-09-18 03:58:42 Latest version is 1.13.7
+2026-09-18 03:58:42 App is up to date.
+2026-09-18 15:25:40 Checking for update using Github
+2026-09-18 15:25:40 Success.
+2026-09-18 15:25:40 Latest version is 1.13.7
+2026-09-18 15:25:40 App is up to date.
+2026-09-18 16:25:40 Checking for update using Github
+2026-09-18 16:25:40 Success.
+2026-09-18 16:25:40 Latest version is 1.13.7
+2026-09-18 16:25:40 App is up to date.
+2026-09-18 17:25:40 Checking for update using Github
+2026-09-18 17:25:40 Success.
+2026-09-18 17:25:40 Latest version is 1.13.7
+2026-09-18 17:25:40 App is up to date.
+2026-09-18 18:25:40 Checking for update using Github
+2026-09-18 18:25:40 Success.
+2026-09-18 18:25:40 Latest version is 1.13.7
+2026-09-18 18:25:40 App is up to date.
+2026-09-18 19:25:40 Checking for update using Github
+2026-09-18 19:25:40 Success.
+2026-09-18 19:25:40 Latest version is 1.13.7
+2026-09-18 19:25:40 App is up to date.
+2026-09-18 20:25:40 Checking for update using Github
+2026-09-18 20:25:40 Success.
+2026-09-18 20:25:40 Latest version is 1.13.7
+2026-09-18 20:25:40 App is up to date.
+2026-09-18 21:25:40 Checking for update using Github
+2026-09-18 21:25:40 Success.
+2026-09-18 21:25:40 Latest version is 1.13.7
+2026-09-18 21:25:40 App is up to date.
+2026-09-18 22:25:40 Checking for update using Github
+2026-09-18 22:25:40 Success.
+2026-09-18 22:25:40 Latest version is 1.13.7
+2026-09-18 22:25:40 App is up to date.
+2026-09-18 23:25:40 Checking for update using Github
+2026-09-18 23:25:40 Success.
+2026-09-18 23:25:40 Latest version is 1.13.7
+2026-09-18 23:25:40 App is up to date.
+2026-09-19 00:25:40 Checking for update using Github
+2026-09-19 00:25:41 Success.
+2026-09-19 00:25:41 Latest version is 1.13.7
+2026-09-19 00:25:41 App is up to date.
+2026-09-19 01:25:40 Checking for update using Github
+2026-09-19 01:25:41 Success.
+2026-09-19 01:25:41 Latest version is 1.13.7
+2026-09-19 01:25:41 App is up to date.
+2026-09-19 02:25:40 Checking for update using Github
+2026-09-19 02:25:41 Success.
+2026-09-19 02:25:41 Latest version is 1.13.7
+2026-09-19 02:25:41 App is up to date.
+2026-09-19 14:53:00 Checking for update using Github
+2026-09-19 14:53:00 Success.
+2026-09-19 14:53:00 Latest version is 1.13.7
+2026-09-19 14:53:00 App is up to date.
+2026-09-19 15:53:00 Checking for update using Github
+2026-09-19 15:53:00 Success.
+2026-09-19 15:53:00 Latest version is 1.13.7
+2026-09-19 15:53:00 App is up to date.
+2026-09-19 16:53:00 Checking for update using Github
+2026-09-19 16:53:00 Success.
+2026-09-19 16:53:00 Latest version is 1.13.7
+2026-09-19 16:53:00 App is up to date.
+2026-09-19 17:53:00 Checking for update using Github
+2026-09-19 17:53:00 Success.
+2026-09-19 17:53:00 Latest version is 1.13.7
+2026-09-19 17:53:00 App is up to date.
+2026-09-19 18:53:00 Checking for update using Github
+2026-09-19 18:53:00 Success.
+2026-09-19 18:53:00 Latest version is 1.13.7
+2026-09-19 18:53:00 App is up to date.
+2026-09-19 21:08:25 Checking for update using Github
+2026-09-19 21:08:27 Success.
+2026-09-19 21:08:27 Latest version is 1.13.7
+2026-09-19 21:08:27 App is up to date.
+2026-09-19 22:08:25 Checking for update using Github
+2026-09-19 22:08:26 Success.
+2026-09-19 22:08:26 Latest version is 1.13.7
+2026-09-19 22:08:26 App is up to date.
+2026-09-19 23:08:25 Checking for update using Github
+2026-09-19 23:08:27 Success.
+2026-09-19 23:08:27 Latest version is 1.13.7
+2026-09-19 23:08:27 App is up to date.
+2026-09-20 00:08:25 Checking for update using Github
+2026-09-20 00:08:26 Success.
+2026-09-20 00:08:26 Latest version is 1.13.7
+2026-09-20 00:08:26 App is up to date.
+2026-09-20 01:08:25 Checking for update using Github
+2026-09-20 01:08:26 Success.
+2026-09-20 01:08:26 Latest version is 1.13.7
+2026-09-20 01:08:26 App is up to date.
+2026-09-20 02:08:26 Checking for update using Github
+2026-09-20 02:08:27 Success.
+2026-09-20 02:08:27 Latest version is 1.13.7
+2026-09-20 02:08:27 App is up to date.
+2026-09-20 03:08:26 Checking for update using Github
+2026-09-20 03:08:27 Success.
+2026-09-20 03:08:27 Latest version is 1.13.7
+2026-09-20 03:08:27 App is up to date.
+2026-09-20 04:08:26 Checking for update using Github
+2026-09-20 04:08:26 Success.
+2026-09-20 04:08:26 Latest version is 1.13.7
+2026-09-20 04:08:26 App is up to date.
+2026-09-20 05:08:26 Checking for update using Github
+2026-09-20 05:08:26 Success.
+2026-09-20 05:08:26 Latest version is 1.13.7
+2026-09-20 05:08:26 App is up to date.
+2026-09-20 16:25:30 Checking for update using Github
+2026-09-20 16:25:31 Success.
+2026-09-20 16:25:31 Latest version is 1.13.7
+2026-09-20 16:25:31 App is up to date.
+2026-09-20 17:25:30 Checking for update using Github
+2026-09-20 17:25:31 Success.
+2026-09-20 17:25:31 Latest version is 1.13.7
+2026-09-20 17:25:31 App is up to date.
+2026-09-20 18:25:31 Checking for update using Github
+2026-09-20 18:25:31 Success.
+2026-09-20 18:25:31 Latest version is 1.13.7
+2026-09-20 18:25:31 App is up to date.
+2026-09-20 19:25:31 Checking for update using Github
+2026-09-20 19:25:31 Success.
+2026-09-20 19:25:31 Latest version is 1.13.7
+2026-09-20 19:25:31 App is up to date.
+2026-09-20 20:25:31 Checking for update using Github
+2026-09-20 20:25:31 Success.
+2026-09-20 20:25:31 Latest version is 1.13.7
+2026-09-20 20:25:31 App is up to date.
+2026-09-20 21:25:31 Checking for update using Github
+2026-09-20 21:25:31 Success.
+2026-09-20 21:25:31 Latest version is 1.13.7
+2026-09-20 21:25:31 App is up to date.
+2026-09-20 22:25:31 Checking for update using Github
+2026-09-20 22:25:31 Success.
+2026-09-20 22:25:31 Latest version is 1.13.7
+2026-09-20 22:25:31 App is up to date.
+2026-09-21 00:08:25 Checking for update using Github
+2026-09-21 00:08:25 Success.
+2026-09-21 00:08:25 Latest version is 1.13.7
+2026-09-21 00:08:25 App is up to date.
+2026-09-21 01:08:25 Checking for update using Github
+2026-09-21 01:08:25 Success.
+2026-09-21 01:08:25 Latest version is 1.13.7
+2026-09-21 01:08:25 App is up to date.
+2026-09-21 02:08:25 Checking for update using Github
+2026-09-21 02:08:25 Success.
+2026-09-21 02:08:25 Latest version is 1.13.7
+2026-09-21 02:08:25 App is up to date.
+2026-12-23 05:10:25 Loaded main app package /opt/Obsidian/resources/obsidian.asar
+2026-12-23 05:10:25 Checking for update using Github
+2026-12-23 05:10:26 Success.
+2026-12-23 05:10:26 Latest version is 1.16.2
+2026-12-23 05:10:26 Downloading update from https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian-1.16.2.asar.gz
+2026-12-23 05:10:28 Verifying hash & signature. Size= 8806486
+2026-12-23 05:10:28 Saving file
+2026-12-23 05:10:29 Update complete.
+2026-12-23 19:38:25 Loaded updated app /home/abubakr/.config/obsidian/obsidian-1.16.2.asar
+2026-12-23 19:38:25 Checking for update using Github
+2026-12-23 19:38:26 Success.
+2026-12-23 19:38:26 Latest version is 1.16.2
+2026-12-23 19:38:26 App is up to date.
+2026-12-23 21:03:43 Loaded updated app /home/abubakr/.config/obsidian/obsidian-1.16.2.asar
+2026-12-23 21:03:44 Checking for update using Github
+2026-12-23 21:03:45 Success.
+2026-12-23 21:03:45 Latest version is 1.16.2
+2026-12-23 21:03:45 App is up to date.
+2026-12-23 22:03:43 Checking for update using Github
+2026-12-23 22:03:43 Success.
+2026-12-23 22:03:43 Latest version is 1.16.2
+2026-12-23 22:03:43 App is up to date.
+2026-12-24 03:47:02 Loaded updated app /home/abubakr/.config/obsidian/obsidian-1.16.2.asar
+2026-12-24 03:47:02 Checking for update using Github
+2026-12-24 03:47:02 Success.
+2026-12-24 03:47:02 Latest version is 1.16.2
+2026-12-24 03:47:02 App is up to date.
+2026-12-24 03:54:54 Loaded updated app /home/abubakr/.config/obsidian/obsidian-1.16.2.asar
+2026-12-24 03:54:54 Checking for update using Github
+2026-12-24 03:54:55 Success.
+2026-12-24 03:54:55 Latest version is 1.16.2
+2026-12-24 03:54:55 App is up to date.
+2026-12-24 04:54:54 Checking for update using Github
+2026-12-24 04:54:54 Success.
+2026-12-24 04:54:54 Latest version is 1.16.2
+2026-12-24 04:54:54 App is up to date.
+2026-12-24 05:54:54 Checking for update using Github
+2026-12-24 05:54:54 Success.
+2026-12-24 05:54:54 Latest version is 1.16.2
+2026-12-24 05:54:54 App is up to date.
+2026-12-24 16:57:50 Checking for update using Github
+2026-12-24 16:57:50 Success.
+2026-12-24 16:57:50 Latest version is 1.16.2
+2026-12-24 16:57:50 App is up to date.
+2026-12-24 17:57:50 Checking for update using Github
+2026-12-24 17:57:50 Success.
+2026-12-24 17:57:50 Latest version is 1.16.2
+2026-12-24 17:57:50 App is up to date.
+2026-12-24 18:57:50 Checking for update using Github
+2026-12-24 18:57:50 Success.
+2026-12-24 18:57:50 Latest version is 1.16.2
+2026-12-24 18:57:50 App is up to date.
+2026-12-24 19:57:50 Checking for update using Github
+2026-12-24 19:57:51 Success.
+2026-12-24 19:57:51 Latest version is 1.16.2
+2026-12-24 19:57:51 App is up to date.
+2026-12-24 20:57:51 Checking for update using Github
+2026-12-24 20:57:51 Success.
+2026-12-24 20:57:51 Latest version is 1.16.2
+2026-12-24 20:57:51 App is up to date.
+2026-12-24 21:57:51 Checking for update using Github
+2026-12-24 21:57:51 Success.
+2026-12-24 21:57:51 Latest version is 1.16.2
+2026-12-24 21:57:51 App is up to date.
+2026-12-24 22:57:51 Checking for update using Github
+2026-12-24 22:57:51 Success.
+2026-12-24 22:57:51 Latest version is 1.16.2
+2026-12-24 22:57:51 App is up to date.
+2026-12-24 23:57:51 Checking for update using Github
+2026-12-24 23:57:51 Success.
+2026-12-24 23:57:51 Latest version is 1.16.2
+2026-12-24 23:57:51 App is up to date.
+2026-12-25 00:57:51 Checking for update using Github
+2026-12-25 00:57:51 Success.
+2026-12-25 00:57:51 Latest version is 1.16.2
+2026-12-25 00:57:51 App is up to date.
+2026-12-25 01:57:51 Checking for update using Github
+2026-12-25 01:57:51 Success.
+2026-12-25 01:57:51 Latest version is 1.16.2
+2026-12-25 01:57:51 App is up to date.
+2026-12-25 02:57:51 Checking for update using Github
+2026-12-25 02:57:51 Success.
+2026-12-25 02:57:51 Latest version is 1.16.2
+2026-12-25 02:57:51 App is up to date.
+2026-12-25 03:57:51 Checking for update using Github
+2026-12-25 03:57:51 Success.
+2026-12-25 03:57:51 Latest version is 1.16.2
+2026-12-25 03:57:51 App is up to date.
+2026-12-25 04:57:51 Checking for update using Github
+2026-12-25 04:57:51 Success.
+2026-12-25 04:57:51 Latest version is 1.16.2
+2026-12-25 04:57:51 App is up to date.
+2026-12-25 16:13:20 Checking for update using Github
+2026-12-25 16:13:20 Success.
+2026-12-25 16:13:20 Latest version is 1.16.2
+2026-12-25 16:13:20 App is up to date.
+2026-12-26 12:19:35 Checking for update using Github
+2026-12-26 12:19:36 Success.
+2026-12-26 12:19:36 Latest version is 1.16.2
+2026-12-26 12:19:36 App is up to date.
+2026-12-27 04:00:54 Checking for update using Github
+2026-12-27 04:00:54 Success.
+2026-12-27 04:00:54 Latest version is 1.16.2
+2026-12-27 04:00:54 App is up to date.
+2026-12-27 05:00:54 Checking for update using Github
+2026-12-27 05:00:55 Success.
+2026-12-27 05:00:55 Latest version is 1.16.2
+2026-12-27 05:00:55 App is up to date.
+2026-12-27 21:06:38 Checking for update using Github
+2026-12-27 21:06:38 Success.
+2026-12-27 21:06:38 Latest version is 1.16.2
+2026-12-27 21:06:38 App is up to date.
+2026-12-28 05:05:53 Checking for update using Github
+2026-12-28 05:05:53 Success.
+2026-12-28 05:05:53 Latest version is 1.16.2
+2026-12-28 05:05:53 App is up to date.
+2026-12-28 06:05:53 Checking for update using Github
+2026-12-28 06:05:53 Success.
+2026-12-28 06:05:53 Latest version is 1.16.2
+2026-12-28 06:05:53 App is up to date.
+2026-12-28 07:05:53 Checking for update using Github
+2026-12-28 07:05:53 Success.
+2026-12-28 07:05:53 Latest version is 1.16.2
+2026-12-28 07:05:53 App is up to date.
+2026-12-28 17:30:04 Checking for update using Github
+2026-12-28 17:30:04 Success.
+2026-12-28 17:30:04 Latest version is 1.16.2
+2026-12-28 17:30:04 App is up to date.
+2026-12-28 18:30:04 Checking for update using Github
+2026-12-28 18:30:04 Success.
+2026-12-28 18:30:04 Latest version is 1.16.2
+2026-12-28 18:30:04 App is up to date.
+2026-12-28 19:30:04 Checking for update using Github
+2026-12-28 19:30:05 Success.
+2026-12-28 19:30:05 Latest version is 1.16.2
+2026-12-28 19:30:05 App is up to date.
+2026-12-28 20:30:05 Checking for update using Github
+2026-12-28 20:30:05 Success.
+2026-12-28 20:30:05 Latest version is 1.16.2
+2026-12-28 20:30:05 App is up to date.
+2026-12-28 21:30:05 Checking for update using Github
+2026-12-28 21:30:05 Success.
+2026-12-28 21:30:05 Latest version is 1.16.2
+2026-12-28 21:30:05 App is up to date.
+2026-12-28 22:30:05 Checking for update using Github
+2026-12-28 22:30:05 Success.
+2026-12-28 22:30:05 Latest version is 1.16.2
+2026-12-28 22:30:05 App is up to date.
+2026-12-28 23:30:05 Checking for update using Github
+2026-12-28 23:30:05 Success.
+2026-12-28 23:30:05 Latest version is 1.16.2
+2026-12-28 23:30:05 App is up to date.
+2026-12-29 00:30:05 Checking for update using Github
+2026-12-29 00:30:05 Success.
+2026-12-29 00:30:05 Latest version is 1.16.2
+2026-12-29 00:30:05 App is up to date.
+2026-12-29 01:30:05 Checking for update using Github
+2026-12-29 01:30:05 Success.
+2026-12-29 01:30:05 Latest version is 1.16.2
+2026-12-29 01:30:05 App is up to date.
+2026-12-29 02:30:05 Checking for update using Github
+2026-12-29 02:30:05 Success.
+2026-12-29 02:30:05 Latest version is 1.16.2
+2026-12-29 02:30:05 App is up to date.
+2026-12-29 03:30:05 Checking for update using Github
+2026-12-29 03:30:05 Success.
+2026-12-29 03:30:05 Latest version is 1.16.2
+2026-12-29 03:30:05 App is up to date.
+2026-12-29 04:30:05 Checking for update using Github
+2026-12-29 04:30:05 Success.
+2026-12-29 04:30:05 Latest version is 1.16.2
+2026-12-29 04:30:05 App is up to date.
+2026-12-29 05:30:05 Checking for update using Github
+2026-12-29 05:30:05 Success.
+2026-12-29 05:30:05 Latest version is 1.16.2
+2026-12-29 05:30:05 App is up to date.
+2026-12-29 16:34:55 Checking for update using Github
+2026-12-29 16:34:55 Success.
+2026-12-29 16:34:55 Latest version is 1.16.2
+2026-12-29 16:34:55 App is up to date.

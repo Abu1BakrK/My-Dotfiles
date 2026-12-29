@@ -1,0 +1,6 @@
+2026/03/23 20:35:17 log.go:23: Protocol version: auto
+2026/03/23 20:35:17 log.go:23: Network: tcp
+2026/03/24 23:29:09 log.go:23: Protocol version: auto
+2026/03/24 23:29:09 log.go:23: Network: tcp
+2026/03/26 09:34:49 log.go:23: Protocol version: auto
+2026/03/26 09:34:49 log.go:23: Network: tcp

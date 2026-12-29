@@ -1,0 +1,1 @@
+../../../My-Dotfiles1/.config/hypr/scripts/set-wayland-env.sh
